@@ -1,5 +1,9 @@
 # Changelog
 
+## Moved to Emily is Away Hub
+
+Emily is Away 3 Access is now part of [Emily is Away Hub](https://github.com/shaysters/emily-is-away-hub), one mod for all three Emily is Away games. This mod's installer now installs Emily is Away Hub. This repository won't get any more updates.
+
 ## 1.0.1 (2026-11-12)
 
 ### Fixed
